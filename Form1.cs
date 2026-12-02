@@ -6,7 +6,7 @@ namespace AICodePacker;
 
 public partial class Form1 : Form
 {
-    private const string DefaultRootFolder = @"C:\Users\Utilizador\source\repos";
+    private const string DefaultRootFolder = @"C:\Users\User\source\repos";
 
     public Form1()
     {
